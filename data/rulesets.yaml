@@ -1,0 +1,35 @@
+# League Fearless Draft Ruleset Presets
+# Coach-editable configuration — no rules are hard-coded in the engine.
+
+presets:
+  lck_lta_bo5_hard:
+    name: "Pro Bo5 Hard Fearless (LCK / LEC / LTA / LCS)"
+    fearless_mode: "HARD"
+    best_of: 5
+    bans_per_game: 10
+    final_game_reset: false
+    loser_chooses_side: true
+
+  pro_bo3_hard:
+    name: "Pro Bo3 Hard Fearless (Regular Season)"
+    fearless_mode: "HARD"
+    best_of: 3
+    bans_per_game: 10
+    final_game_reset: false
+    loser_chooses_side: true
+
+  academy_bo5_soft:
+    name: "Soft Fearless Bo5 (Team-Only Lockouts)"
+    fearless_mode: "SOFT"
+    best_of: 5
+    bans_per_game: 10
+    final_game_reset: false
+    loser_chooses_side: true
+
+  standard_bo5:
+    name: "Standard Bo5 (No Fearless Lockouts)"
+    fearless_mode: "NONE"
+    best_of: 5
+    bans_per_game: 10
+    final_game_reset: false
+    loser_chooses_side: true

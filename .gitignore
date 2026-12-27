@@ -1,0 +1,42 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# JetBrains PyCharm (keep .idea/runConfigurations/ committed, ignore user-local state)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf
+.idea/dataSources.local.xml
+.idea/httpRequests/
+
+# STRICT GRID HACKATHON DATA COMPLIANCE
+# Never commit raw GRID feeds or derived databases/extracts (public OR private repos)
+stl-hackathon-2026-grid-starter/
+grid-data/
+*.zst
+*.jsonl
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+*.db
+.cache/
+
+# OS & env files
+.DS_Store
+.env
+.env.local

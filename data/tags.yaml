@@ -1,0 +1,94 @@
+# Curated Functional Champion Tags (Coach-Editable)
+# NOTE: Roles/positions are derived empirically from match data — NEVER hard-coded here.
+# Tags are ONLY used for human-readable explanations, warnings, and Macro Dossier comp archetypes.
+# Core feasibility & slack math runs strictly on champion identity + empirical positions.
+
+patch: "2026-S1"
+source: "curated"
+
+champions:
+  # Top / Bruiser / Tank
+  KSante: { damage: AD, engage: true, frontline: true, early_skirmish: false }
+  Rumble: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  Renekton: { damage: AD, engage: true, frontline: true, early_skirmish: true }
+  Gnar: { damage: AD, engage: true, frontline: true, early_skirmish: false }
+  Jax: { damage: Mixed, engage: true, frontline: true, early_skirmish: false }
+  Aatrox: { damage: AD, engage: false, frontline: true, early_skirmish: true }
+  Ornn: { damage: Mixed, engage: true, frontline: true, early_skirmish: false }
+  Ambessa: { damage: AD, engage: true, frontline: true, early_skirmish: true }
+  Sion: { damage: AD, engage: true, frontline: true, early_skirmish: false }
+  Gwen: { damage: AP, engage: false, frontline: false, early_skirmish: false }
+  Jayce: { damage: AD, engage: false, frontline: false, early_skirmish: true }
+  Camille: { damage: AD, engage: true, frontline: false, early_skirmish: false }
+  Gragas: { damage: AP, engage: true, frontline: true, early_skirmish: true }
+  Aurora: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  Poppy: { damage: AD, engage: true, frontline: true, early_skirmish: true }
+  Galio: { damage: AP, engage: true, frontline: true, early_skirmish: true }
+
+  # Jungle
+  Vi: { damage: AD, engage: true, frontline: true, early_skirmish: true }
+  Sejuani: { damage: AP, engage: true, frontline: true, early_skirmish: false }
+  Maokai: { damage: AP, engage: true, frontline: true, early_skirmish: false }
+  XinZhao: { damage: AD, engage: true, frontline: true, early_skirmish: true }
+  Wukong: { damage: AD, engage: true, frontline: true, early_skirmish: true }
+  Skarner: { damage: AD, engage: true, frontline: true, early_skirmish: true }
+  Zyra: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  Brand: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  Lillia: { damage: AP, engage: true, frontline: false, early_skirmish: false }
+  Nidalee: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  LeeSin: { damage: AD, engage: true, frontline: false, early_skirmish: true }
+  Viego: { damage: AD, engage: false, frontline: false, early_skirmish: true }
+  Nocturne: { damage: AD, engage: true, frontline: false, early_skirmish: true }
+  JarvanIV: { damage: AD, engage: true, frontline: true, early_skirmish: true }
+  Pantheon: { damage: AD, engage: true, frontline: false, early_skirmish: true }
+  Taliyah: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  Ivern: { damage: AP, engage: false, frontline: false, early_skirmish: false }
+
+  # Mid
+  Azir: { damage: AP, engage: true, frontline: false, early_skirmish: false }
+  Orianna: { damage: AP, engage: false, frontline: false, early_skirmish: false }
+  Ahri: { damage: AP, engage: true, frontline: false, early_skirmish: true }
+  Sylas: { damage: AP, engage: true, frontline: false, early_skirmish: true }
+  Yone: { damage: Mixed, engage: true, frontline: false, early_skirmish: false }
+  Corki: { damage: AD, engage: false, frontline: false, early_skirmish: true }
+  Tristana: { damage: AD, engage: false, frontline: false, early_skirmish: true }
+  Akali: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  LeBlanc: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  Syndra: { damage: AP, engage: false, frontline: false, early_skirmish: false }
+  Viktor: { damage: AP, engage: false, frontline: false, early_skirmish: false }
+  Hwei: { damage: AP, engage: false, frontline: false, early_skirmish: false }
+  Smolder: { damage: AD, engage: false, frontline: false, early_skirmish: false }
+  Neeko: { damage: AP, engage: true, frontline: false, early_skirmish: true }
+  Ryze: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+
+  # Bot / ADC
+  Varus: { damage: AD, engage: true, frontline: false, early_skirmish: true }
+  Kalista: { damage: AD, engage: true, frontline: false, early_skirmish: true }
+  Ashe: { damage: AD, engage: true, frontline: false, early_skirmish: true }
+  Kaisa: { damage: Mixed, engage: false, frontline: false, early_skirmish: true }
+  Xayah: { damage: AD, engage: false, frontline: false, early_skirmish: false }
+  Ezreal: { damage: AD, engage: false, frontline: false, early_skirmish: true }
+  Jhin: { damage: AD, engage: false, frontline: false, early_skirmish: true }
+  Lucian: { damage: AD, engage: false, frontline: false, early_skirmish: true }
+  Zeri: { damage: AD, engage: false, frontline: false, early_skirmish: false }
+  Jinx: { damage: AD, engage: false, frontline: false, early_skirmish: false }
+  MissFortune: { damage: AD, engage: false, frontline: false, early_skirmish: true }
+  Caitlyn: { damage: AD, engage: false, frontline: false, early_skirmish: true }
+  Sivir: { damage: AD, engage: false, frontline: false, early_skirmish: false }
+  Ziggs: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+
+  # Support
+  Rell: { damage: AP, engage: true, frontline: true, early_skirmish: true }
+  Nautilus: { damage: AP, engage: true, frontline: true, early_skirmish: true }
+  Rakan: { damage: AP, engage: true, frontline: false, early_skirmish: true }
+  Alistar: { damage: AP, engage: true, frontline: true, early_skirmish: true }
+  Leona: { damage: AP, engage: true, frontline: true, early_skirmish: true }
+  Braum: { damage: AP, engage: false, frontline: true, early_skirmish: true }
+  Renata: { damage: AP, engage: false, frontline: false, early_skirmish: false }
+  Nami: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  Lulu: { damage: AP, engage: false, frontline: false, early_skirmish: false }
+  Thresh: { damage: AP, engage: true, frontline: false, early_skirmish: true }
+  Bard: { damage: AP, engage: true, frontline: false, early_skirmish: true }
+  TahmKench: { damage: AP, engage: false, frontline: true, early_skirmish: false }
+  Karma: { damage: AP, engage: false, frontline: false, early_skirmish: true }
+  Milio: { damage: AP, engage: false, frontline: false, early_skirmish: false }
